@@ -10,7 +10,7 @@
     "snapshot": "node ./bin/site-snapshot.js"
   },
   "dependencies": {
-    "archiver": "^7.0.1",
+    "archiver": "^8.0.0",
     "website-scraper": "^5.3.1"
   },
   "license": "MIT",
